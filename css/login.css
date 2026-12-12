@@ -1,0 +1,130 @@
+/* შესვლის ბარათის დიზაინი */
+
+.account-card {
+    background-color: var(--body-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-large);
+    box-shadow:var(--box-shadow);
+    width: calc(100% - 30px);
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 35px;
+}
+
+/* მთავარი გვერდის ბმული */
+
+.account-card > a {
+    color: #a98545;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.account-card > a:hover {
+    text-decoration: underline;
+}
+
+/* შესვლის სათაური */
+
+.account-card h1 {
+    color: var(--primary-color);
+    font-size: var(--font-title);
+    text-align: center;
+    margin: 20px 0 30px;
+}
+
+/* ფორმის განლაგება */
+
+.account-card form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-medium);
+}
+
+/* ველების სათაურები */
+
+.account-card label {
+    color:var(--primary-color);
+    font-size: var(--font-medium);
+    font-weight: 500;
+}
+
+/* ელ.ფოსტისა და პაროლის ველები */
+
+.account-card input[type="email"],
+.account-card input[type="password"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #faf9f6;
+    font-family: inherit;
+    font-size: var(--font-medium);
+    box-sizing: border-box;
+    transition: var(--transition);
+}
+
+/* ველზე დაჭერის ეფექტი */
+
+.account-card input[type="email"]:focus,
+.account-card input[type="password"]:focus {
+    outline: 2px solid var(--primary-color);
+     outline-offset: 2px;
+    border-color: #a98545;
+    box-shadow: 0 0 0 3px rgba(169, 133, 69, 0.15);
+}
+
+/* დამახსოვრების განლაგება */
+
+.account-card label[for="choice"] {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+/* Checkbox-ის დიზაინი */
+
+.account-card input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+/* შესვლის ღილაკი */
+
+.account-card button {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: var(--border-radius-medium);
+    font-family: inherit;
+    font-size: var(--font-base);
+    font-weight: var(--font-weight);
+    cursor: pointer;
+    
+}
+
+/* ღილაკზე მაუსის მიტანის ეფექტი */
+
+.account-card button:hover {
+    text-align: center;
+    background-color: #a98545;
+}
+
+/* რეგისტრაციის ბმული */
+
+.account-card p a {
+    color: #a98545;
+    font-weight: var(--font-weight);
+    text-decoration: none;
+}
+.account-card p {
+    text-align: center;
+    font-size: var(--font-medium);
+    color: #666666;
+    margin-top: 25px;
+}

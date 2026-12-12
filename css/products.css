@@ -1,0 +1,92 @@
+.product-card {
+    background-color: var(--white);                       
+    border: 1px solid var(--border-color);                 
+    border-radius: var(--border-radius-large);                     
+    padding: var(--padding-medium);                        
+    position: relative;                                    
+    display: flex;                                         
+    flex-direction: column;                               
+    gap: var(--gap-medium);                                
+    transition: var(--transition);                         
+}
+.product-card:hover {
+    box-shadow: var(--box-shadow-hover);                    
+    transform: translateY(-5px);                            
+}
+.book-image {
+    width: 100%;                                             
+    border-radius: var(--border-radius-medium);               
+    margin-top: 10px;                                         
+    transition: var(--transition);                            
+    height: var(--book-height);                               
+    object-fit: contain;                                      
+}
+.product-card:hover .book-image {
+    transform: scale(1.05);                                    
+}
+.product-card h2 {
+    font-size: var(--font-large);                              
+    font-weight: bold;                                         
+    line-height: var(--line-height);                           
+}
+.book-reviews span {
+    font-size: var(--font-medium);                              
+    color: var(--star-color);                                   
+    letter-spacing: 2px;                                        
+}
+.book-price {
+    font-size: var(--font-price);                               
+    font-weight: bold;                                          
+    color: var(--text-color);                                  
+}
+ 
+ .products-grid {
+    display: grid;                                        
+    grid-template-columns:  repeat(auto-fill, minmax(min(100%, 220px), 1fr));     
+    gap: var(--gap-large);                                
+
+}
+.products-header h1 {
+    font-size: var(--font-title);                         
+    font-weight: bold;                                   
+}
+
+.products-header {
+    display: flex;                                       
+    justify-content: space-between;                      
+    gap: var(--gap-large);                                
+    margin-bottom: 25px; 
+     max-width: var(--max-width);
+    margin: 0 auto 25px;
+    padding: var(--padding-two-side);
+    align-items: center;                                 
+}
+
+
+.product-card-buttons {
+    display: flex;                                       
+    justify-content: space-between;                        
+    gap: var(--gap-small);                                
+}
+.new-badge {
+    position: absolute;                                     
+    top: 12px;                                              
+    left: 12px;                                             
+    background-color: red;                                 
+    padding: 4px 10px;                                      
+    border-radius: var(--border-radius-small);                  
+    font-size: var(--font-small);                           
+    color: var(--white);                                    
+    z-index: 10;                                            
+}
+
+/* მარჯვენა მხარის წიგნების განლაგების სტილი */
+.container {
+    display: flex;                                      
+    gap: var(--gap-large);                              
+    max-width: var(--max-width);                       
+    margin: 0 auto;
+    padding: var(--padding-two-side);                  
+    flex: 1 ;
+    min-width: 0;
+}

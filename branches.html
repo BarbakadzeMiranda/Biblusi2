@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ფილიალები და კონტაქტი - ბიბლუსი</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@100..900&family=Noto+Serif+Georgian:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@100..900&family=Noto+Serif+Georgian:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/branches.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="icon" href="assets/icons/biblusi.png" type="image/png" />
+  </head>
+  <body>
+    <!--ჰედერი-->
+    <header>
+      <!--ჰედერის ზედა ნაწილი-->
+      <div class="header-top">
+        <a href="index.html">
+          <img src="assets/icons/biblusi.png" alt="biblusi-shop" class="logo" />
+        </a>
+      </div>
+      <!--ჰედერის ნავიგაცია-->
+      <nav class="header-nav">
+        <a href="index.html" aria-label="წიგნები">წიგნები</a>
+        <a href="school-related.html" aria-label="სასკოლო">სასკოლო</a>
+        <a href="discount.html" aria-label="ფასდაკლება">ფასდაკლება</a>
+        <form action="search.php" method="get" class="search-form">
+          <input
+            type="search"
+            name="q"
+            aria-label="პროდუქტის ძებნა"
+            placeholder="რისი მოძებნა გსურს?..."
+          />
+
+          <button type="submit" aria-label="ძებნა">
+            <img
+              src="assets/icons/magnifying-glass.png"
+              alt="search"
+              class="search-icon"
+            />
+          </button>
+        </form>
+        <!--ჰედერის აიქონები-->
+        <div class="header-icons">
+          <a href="cart.html" aria-label="კალათა">
+            <img
+              src="assets/icons/shopping-bag.png"
+              alt="cart"
+              class="cart-icon"
+            />
+          </a>
+          <a href="wishlist.html" aria-label="სურვილები">
+            <img
+              src="assets/icons/heart.png"
+              alt="wishlist"
+              class="wishlist-icon"
+            />
+          </a>
+          <a href="login.html" aria-label="შესვლა/რეგისტრაცია">
+            <img src="assets/icons/user.png" alt="user" class="user-icon" />
+          </a>
+        </div>
+      </nav>
+      <input type="checkbox" id="menu-toggle"/>
+        <label for="menu-toggle" class="burger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+ <nav class="mobile-nav">
+        <a href="index.html" aria-label="წიგნები">წიგნები</a>
+        <a href="school-related.html" aria-label="სასკოლო">სასკოლო</a>
+        <a href="discount.html" aria-label="ფასდაკლება">ფასდაკლება</a>
+
+        <form action="search.php" method="get" class="search-form">
+          <input
+            type="search"
+            name="q"
+            aria-label="პროდუქტის ძებნა"
+            placeholder="რისი მოძებნა გსურს?..."
+          />
+
+          <button type="submit" aria-label="ძებნა">
+            <img src="assets/icons/magnifying-glass.png" alt="search" />
+          </button>
+        </form>
+        <!--ჰედერის აიქონები-->
+        <div class="header-icons">
+          <a href="cart.html" aria-label="კალათა">
+            <img
+              src="assets/icons/shopping-bag.png"
+              alt="cart"
+              class="cart-icon"
+            />
+          </a>
+          <a href="wishlist.html" aria-label="სურვილები">
+            <img
+              src="assets/icons/heart.png"
+              alt="wishlist"
+              class="wishlist-icon"
+            />
+          </a>
+          <a href="login.html" aria-label="შესვლა/რეგისტრაცია">
+            <img src="assets/icons/user.png" alt="user" class="user-icon" />
+          </a>
+        </div>
+      </nav>
+    </header>
+    <!--სათაური და დალაგების ფუნქცია-->
+    <section class="about-banner">
+      <img
+        src="assets/images/biblusi-cover.png"
+        alt="biblusi"
+        class="cover-image"
+      />
+    </section>
+
+    <main class="contact-page">
+      <h1>კონტაქტი</h1>
+
+      <!-- საკონტაქტო განყოფილება -->
+      <section class="contact-layout">
+        <!-- მთავარი ოფისი -->
+        <div class="contact-panel">
+          <h2>მთავარი ოფისი</h2>
+
+          <p>თბილისი, იოსებიძის ქ. №49</p>
+
+          <p>სამუშაო საათები: 09:30-18:00</p>
+
+          <p>
+            <a href="tel:+995322486844"> +995 (32) 248 68 44 </a>
+          </p>
+
+          <p>
+            <a href="mailto:info@biblusi.ge"> info@biblusi.ge </a>
+          </p>
+
+          <!-- რუკა -->
+          <iframe
+            src="https://maps.google.com/maps?q=იოსებიძის%2049%20თბილისი&amp;output=embed"
+            title="მთავარი ოფისის რუკა"
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+
+        <!-- საკონტაქტო ფორმა -->
+        <form class="contact-form" action="submit_form.php" method="post">
+          <h2>მოგვწერეთ</h2>
+
+          <label for="email">ელფოსტა</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            placeholder="example@mail.com"
+            required
+          />
+
+          <label for="first-name">სახელი</label>
+          <input
+            type="text"
+            id="first-name"
+            name="first-name"
+            autocomplete="given-name"
+            placeholder="სახელი"
+            required
+          />
+
+          <label for="last-name">გვარი</label>
+          <input
+            type="text"
+            id="last-name"
+            name="last-name"
+            autocomplete="family-name"
+            placeholder="გვარი"
+            required
+          />
+
+          <label for="message">შეტყობინება</label>
+          <textarea
+            id="message"
+            type="text"
+            name="message"
+            placeholder="შეიყვანეთ თქვენი შეტყობინება აქ..."
+            rows="3"
+            required
+          >
+          </textarea>
+
+          <button type="submit">გაგზავნა</button>
+        </form>
+      </section>
+
+      <!-- ფილიალების განყოფილება -->
+      <section class="branches-section">
+        <h2>ფილიალები</h2>
+
+        <div class="branches-grid">
+          <!-- პირველი ფილიალი -->
+          <article class="branch-card">
+            <h3>ბიბლუსი-ბახტრიონი</h3>
+
+            <p>თბილისი, ბახტრიონის #14ა</p>
+
+            <p>სამუშაო საათები: 10:00-21:00</p>
+
+            <p>
+              <a href="tel:+995577012956"> 577012956 </a>
+            </p>
+
+            <p>
+              <a href="mailto:baxtrioni@biblusi.ge"> baxtrioni@biblusi.ge </a>
+            </p>
+          </article>
+
+          <!-- მეორე ფილიალი -->
+          <article class="branch-card">
+            <h3>ბიბლუსი-კანდელაკი</h3>
+
+            <p>თბილისი, კანდელაკის #7</p>
+
+            <p>სამუშაო საათები: 09:30-22:00</p>
+
+            <p>
+              <a href="tel:+995577093899"> 577093899 </a>
+            </p>
+
+            <p>
+              <a href="mailto:gagarini@biblusi.ge"> gagarini@biblusi.ge </a>
+            </p>
+          </article>
+
+          <!-- მესამე ფილიალი -->
+          <article class="branch-card">
+            <h3>ბიბლუსი-გლდანი</h3>
+            <p>თბილისი, გლდანი მოლი</p>
+            <p>სამუშაო საათები: 10:00-22:00</p>
+            <p>
+              <a href="tel:+995577012909"> 577012909 </a>
+            </p>
+            <p>
+              <a href="mailto:gldani2@biblusi.ge"> gldani2@biblusi.ge </a>
+            </p>
+          </article>
+          <!-- მეოთხე ფილიალი -->
+          <article class="branch-card">
+            <h3>ბიბლუსი-გალერია</h3>
+            <p>თბილისი, გალერია თბილისი, 3 სართული</p>
+            <p>სამუშაო საათები: 10:00-22:00</p>
+            <p>
+              <a href="tel:+995577048899"> 577048899 </a>
+            </p>
+            <p>
+              <a href="mailto:tavisufleba@biblusi.ge">
+                tavisufleba@biblusi.ge
+              </a>
+            </p>
+          </article>
+          <!-- მეხუთე ფილიალი -->
+          <article class="branch-card">
+            <h3>ბიბლუსი-გამსახურდია</h3>
+            <p>ბათუმი, გამსახურდიას #45</p>
+            <p>სამუშაო საათები: 09:30-19:00</p>
+            <p>
+              <a href="tel:+995577012945"> 577012945 </a>
+            </p>
+            <p>
+              <a href="mailto:batumi2@biblusi.ge"> batumi2@biblusi.ge </a>
+            </p>
+          </article>
+          <!-- მეექვსე ფილიალი -->
+          <article class="branch-card">
+            <h3>ბიბლუსი-ფალიაშვილი</h3>
+            <p>ქუთაისი, ფალიაშვილის #31</p>
+            <p>სამუშაო საათები: 10:00-19:00</p>
+            <p>
+              <a href="tel:+995577012960"> 577012960 </a>
+            </p>
+            <p>
+              <a href="mailto:kutaisi1@biblusi.ge"> kutaisi1@biblusi.ge </a>
+            </p>
+          </article>
+          <!-- მეშვიდე ფილიალი -->
+          <article class="branch-card">
+            <h3>ბიბლუსი-მეგობრობა</h3>
+            <p>რუსთავი, მეგობრობის #12</p>
+            <p>სამუშაო საათები: 10:00-19:30</p>
+            <p>
+              <a href="tel:+995577012958"> 577012958 </a>
+            </p>
+            <p>
+              <a href="mailto:rustavi@biblusi.ge"> rustavi@biblusi.ge </a>
+            </p>
+          </article>
+          <!-- მერვე ფილიალი -->
+          <article class="branch-card">
+            <h3>ბიბლუსი-სტალინი</h3>
+            <p>გორი, სტალინის #9</p>
+            <p>სამუშაო საათები: 09:30-18:00</p>
+            <p>
+              <a href="tel:+995577012949"> 577012949 </a>
+            </p>
+            <p>
+              <a href="mailto:gori@biblusi.ge"> gori@biblusi.ge </a>
+            </p>
+          </article>
+          <!-- მეცხრე ფილიალი -->
+          <article class="branch-card">
+            <h3>ბიბლუსი-გამსახურდია</h3>
+            <p>ზუგდიდი, გამსახურდიას #21</p>
+            <p>სამუშაო საათები: 09:30-18:00</p>
+            <p>
+              <a href="tel:+995577012952"> 577012952 </a>
+            </p>
+            <p>
+              <a href="mailto:zugdidi2@biblusi.ge"> zugdidi2@biblusi.ge </a>
+            </p>
+          </article>
+        </div>
+        <p class="branches-more">
+          <a href="https://biblusi.ge/contact"> ყველა ფილიალის ნახვა </a>
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-content">
+        <img
+          src="assets/icons/biblusi.png"
+          alt="biblusi-shop"
+          class="footer-logo"
+        />
+        <p>მისამართი: თბილისი, იოსებიძის ქ. №49</p>
+        <address>
+          <a href="mailto:info@biblusi.ge" aria-label="ელ.ფოსტა"
+            >ელ.ფოსტა:info@biblusi.ge</a
+          >
+          <a href="tel:+995322486844" aria-label="ტელეფონი"
+            >ტელ: +995 (32) 248 68 44</a
+          >
+        </address>
+        <div class="social-icons">
+          <a
+            href="https://www.facebook.com/biblusi.ge/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="facebook"
+            class="social-icon"
+          >
+            <img
+              src="assets/icons/facebook.svg"
+              alt="facebook"
+              class="social-img"
+            />
+          </a>
+          <a
+            href="https://www.instagram.com/biblusi_official/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="instagram"
+            class="social-icon"
+          >
+            <img
+              src="assets/icons/instagram.svg"
+              alt="instagram"
+              class="social-img"
+            />
+          </a>
+          <a
+            href="https://www.youtube.com/user/biblusi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="youtube"
+            class="social-icon"
+          >
+            <img
+              src="assets/icons/youtube.png"
+              alt="youtube"
+              class="social-img"
+            />
+          </a>
+          <a
+            href="https://www.tiktok.com/@biblusi_official?"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="tik-tok"
+            class="social-icon"
+          >
+            <img
+              src="assets/icons/tik-tok.svg"
+              alt="tik-tok"
+              class="social-img"
+            />
+          </a>
+        </div>
+        <div class="company-info">
+          <h3 class="company-name" aria-label="კომპანია">კომპანია</h3>
+          <a href="about.html" aria-label="ჩვენს შესახებ">ჩვენს შესახებ</a>
+          <a href="branches.html" aria-label="ფილიალები">ფილიალები</a>
+        </div>
+        <div class="map">
+          <h3>მთავარი ოფისი</h3>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47657.94755182925!2d44.84534559699106!3d41.70710120322505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40440d8c8a2c658d%3A0xb08e5af2593adea5!2z4YOR4YOY4YOR4YOa4YOj4YOh4YOY!5e0!3m2!1ska!2sge!4v1796108291072!5m2!1ska!2sge"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            title="Google Maps"
+            aria-label="Google Maps"
+          >
+          </iframe>
+        </div>
+
+        <p class="copyright">&copy; 2021 ბიბლუსი.ყველა უფლება დაცულია.</p>
+      </div>
+    </footer>
+  </body>
+</html>

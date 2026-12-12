@@ -1,0 +1,147 @@
+/* კონტაქტისა და ფილიალების მთავარი კონტეინერი */
+
+.contact-page {
+    max-width: var(--max-width);
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: var(--font-family);
+    color: var(--primary-color);
+}
+.contact-page h2,
+.contact-page h3 {
+    margin-bottom: 15px;
+}
+/* მთავარი სათაურები */
+
+.contact-page h1,
+.branches-section > h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* საკონტაქტო განყოფილების განლაგება */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* საკონტაქტო ბლოკებისა და ქარდების საერთო დიზაინი */
+
+.contact-panel,
+.contact-form,
+.branch-card {
+    background-color: var(--header-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-medium);
+    padding: 24px;
+    min-width: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+
+
+/* პარაგრაფები */
+
+.contact-page p {
+    margin-bottom: 10px;
+    font-size: var(--font-medium);
+}
+
+/* რუკის დიზაინი */
+
+.contact-panel iframe {
+    width: 100%;
+    height: 260px;
+    border: 0;
+    border-radius: var(--border-radius-medium);
+    margin-top: 15px;
+    display: block;
+}
+
+/* საკონტაქტო ფორმა */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* შესავსები ველების დიზაინი */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-medium);
+    font: inherit;
+    background-color: var(--white);
+}
+
+/* შეტყობინების ველის ზომის ცვლილება */
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* გაგზავნის ღილაკი */
+
+.contact-form button {
+    padding: 12px;
+    background-color: #542027;
+    color: var(--white);
+    border: 0;
+    border-radius: var(--border-radius-medium);
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.contact-form button:hover {
+    background-color: rgba(90, 7, 7, 0.544);
+}
+
+/* ფილიალების განყოფილება */
+
+.branches-section {
+    margin-top: 45px;
+}
+
+/* ფილიალების ქარდების განლაგება */
+
+.branches-grid {
+    display: grid;
+    grid-template-columns:   repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+    gap: 20px;
+}
+
+/* თითოეული ფილიალის ქარდი */
+
+.branch-card {
+    border-top: 4px solid #a98545;
+}
+
+/* ბმულების ჰოვერი */
+
+.contact-page a:hover {
+    color: #a98545;
+    text-decoration: underline;
+}
+
+/* ყველა ფილიალის სანახავი ბმული */
+
+.branches-more {
+    text-align: center;
+    margin-top: 24px;
+    color:#80602b;
+}
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible,
+.contact-form button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+
+

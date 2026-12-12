@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ბიბლუსი - რეგისტრაცია</title>
+    <meta name="description"
+      content="რეგისტრაცია ბიბლუსის ონლაინ მაღაზიაში, რათა ისარგებლოთ მრავალფეროვანი წიგნების, სასკოლო ნივთების და ფასდაკლებების შეთავაზებებით.">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@100..900&family=Noto+Serif+Georgian:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/register.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="icon" href="assets/icons/biblusi.png" type="image/png" />
+  </head>
+  <body>
+    <!--ჰედერი-->
+    <header>
+      <!--ჰედერის ზედა ნაწილი-->
+      <div class="header-top">
+        <a href="index.html">
+          <img src="assets/icons/biblusi.png" alt="biblusi-shop" class="logo" />
+        </a>
+      </div>
+      <!--ჰედერის ნავიგაცია-->
+      <nav class="header-nav">
+        <a href="index.html" aria-label="წიგნები">წიგნები</a>
+        <a href="school-related.html" aria-label="სასკოლო">სასკოლო</a>
+        <a href="discount.html" aria-label="ფასდაკლება">ფასდაკლება</a>
+        <form action="search.php" method="get" class="search-form">
+          <input
+            type="search"
+            name="q"
+            aria-label="პროდუქტის ძებნა"
+            placeholder="რისი მოძებნა გსურს?..."
+          />
+
+          <button type="submit" aria-label="ძებნა">
+            <img src="assets/icons/magnifying-glass.png" alt="" />
+          </button>
+        </form>
+        <!--ჰედერის აიქონები-->
+        <div class="header-icons">
+          <a href="cart.html" aria-label="კალათა">
+            <img
+              src="assets/icons/shopping-bag.png"
+              alt="cart"
+              class="cart-icon"
+            />
+          </a>
+          <a href="wishlist.html" aria-label="სურვილები">
+            <img
+              src="assets/icons/heart.png"
+              alt="wishlist"
+              class="wishlist-icon"
+            />
+          </a>
+          <a href="login.html" aria-label="შესვლა/რეგისტრაცია">
+            <img src="assets/icons/user.png" alt="user" class="user-icon" />
+          </a>
+        </div>
+      </nav>
+      <input type="checkbox" id="menu-toggle"/>
+        <label for="menu-toggle" class="burger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+ <nav class="mobile-nav">
+        <a href="index.html" aria-label="წიგნები">წიგნები</a>
+        <a href="school-related.html" aria-label="სასკოლო">სასკოლო</a>
+        <a href="discount.html" aria-label="ფასდაკლება">ფასდაკლება</a>
+
+        <form action="search.php" method="get" class="search-form">
+          <input
+            type="search"
+            name="q"
+            aria-label="პროდუქტის ძებნა"
+            placeholder="რისი მოძებნა გსურს?..."
+          />
+
+          <button type="submit" aria-label="ძებნა">
+            <img src="assets/icons/magnifying-glass.png" alt="search" />
+          </button>
+        </form>
+        <!--ჰედერის აიქონები-->
+        <div class="header-icons">
+          <a href="cart.html" aria-label="კალათა">
+            <img
+              src="assets/icons/shopping-bag.png"
+              alt="cart"
+              class="cart-icon"
+            />
+          </a>
+          <a href="wishlist.html" aria-label="სურვილები">
+            <img
+              src="assets/icons/heart.png"
+              alt="wishlist"
+              class="wishlist-icon"
+            />
+          </a>
+          <a href="login.html" aria-label="შესვლა/რეგისტრაცია">
+            <img src="assets/icons/user.png" alt="user" class="user-icon" />
+          </a>
+        </div>
+      </nav>
+    </header>
+    <!--სათაური და დალაგების ფუნქცია-->
+    <section class="products-header-section">
+      <img
+        src="assets/images/biblusi-cover.png"
+        alt="biblusi"
+        class="cover-image"
+      />
+    </section>
+    <main class="account-card-register-card">
+      <a href="index.html" aria-label="მთავარი გვერდი">მთავარი გვერდი</a>
+      <h1>რეგისტრაცია</h1>
+      <form method="post">
+        <label for="account-type">ანგარიშის ტიპი</label>
+        <select id="account-type" name="account-type" required>
+          <option value="individual">ფიზიკური პირი</option>
+          <option value="company">იურიდიული პირი</option>
+        </select>
+        <div class="from-group">
+          <label for="name">სახელი</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            autocomplete="given-name"
+            required
+            placeholder="შეიყვანეთ თქვენი სახელი"
+          />
+        </div>
+        <div class="from-group">
+          <label for="surname">გვარი</label>
+          <input
+            type="text"
+            id="surname"
+            name="surname"
+            autocomplete="family-name"
+            required
+            placeholder="შეიყვანეთ თქვენი გვარი"
+          />
+        </div>
+        <div class="from-group">
+          <label for="email">ელ.ფოსტა</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            autocomplete="username"
+            placeholder="შეიყვანეთ თქვენი ელ.ფოსტა"
+          />
+        </div>
+        <div class="from-group">
+          <label for="phone">ტელეფონი</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            autocomplete="tel"
+            pattern="5[0-9]{8}"
+            maxlength="9"
+            required
+            placeholder="შეიყვანეთ თქვენი ტელეფონი"
+          />
+        </div>
+        <div class="from-group">
+          <label for="address">მისამართი</label>
+          <input
+            type="text"
+            id="address"
+            name="address"
+            autocomplete="street-address"
+            required
+            placeholder="შეიყვანეთ თქვენი მისამართი"
+          />
+        </div>
+        <div class="from-group">
+          <label for="ID-number">პირადი ნომერი</label>
+          <input
+            type="text"
+            id="ID-number"
+            name="ID-number"
+            autocomplete="off"
+            pattern="[0-9]{11}"
+            minlength="11"
+            maxlength="11"
+            title="შეიყვანეთ 11 ციფრი"
+            required
+            placeholder="შეიყვანეთ თქვენი პირადი ნომერი"
+          />
+        </div>
+        <div class="from-group">
+          <label for="password">პაროლი</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="6"
+            required
+            autocomplete="new-password"
+            placeholder="შეიყვანეთ თქვენი პაროლი"
+          />
+        </div>
+        <div class="from-group">
+          <label for="confirm-password">დაადასტურეთ პაროლი</label>
+          <input
+            type="password"
+            id="confirm-password"
+            name="confirm-password"
+            minlength="6"
+            required
+            autocomplete="confirm-password"
+            placeholder="გაიმეორეთ პაროლი"
+          />
+        </div>
+        <div class="terms-row">
+          <label for="choice">
+            <input
+              type="checkbox"
+              id="choice"
+              name="terms"
+              value="terms"
+              required
+            />
+            <a href="https://biblusi.ge/terms"> გავეცანი წესებსა და პირობებს </a>
+          </label>
+        </div>
+        <button type="submit">ანგარიშის შექმნა</button>
+      </form>
+      <p>უკვე გაქვს ანგარიში? <a href="login.html">შესვლა</a></p>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <img
+          src="assets/icons/biblusi.png"
+          alt="biblusi-shop"
+          class="footer-logo"
+        />
+
+        <p>მისამართი: თბილისი, იოსებიძის ქ. №49</p>
+        <address>
+          <a href="mailto:info@biblusi.ge" aria-label="ელ.ფოსტა"
+            >ელ.ფოსტა:info@biblusi.ge</a
+          >
+          <a href="tel:+995322486844" aria-label="ტელეფონი"
+            >ტელ: +995 (32) 248 68 44</a
+          >
+        </address>
+        <div class="social-icons">
+          <a
+            href="https://www.facebook.com/biblusi.ge/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="facebook"
+            class="social-icon"
+          >
+            <img
+              src="assets/icons/facebook.svg"
+              alt="facebook"
+              class="social-img"
+            />
+          </a>
+          <a
+            href="https://www.instagram.com/biblusi_official/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="instagram"
+            class="social-icon"
+          >
+            <img
+              src="assets/icons/instagram.svg"
+              alt="instagram"
+              class="social-img"
+            />
+          </a>
+          <a
+            href="https://www.youtube.com/user/biblusi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="youtube"
+            class="social-icon"
+          >
+            <img
+              src="assets/icons/youtube.png"
+              alt="youtube"
+              class="social-img"
+            />
+          </a>
+          <a
+            href="https://www.tiktok.com/@biblusi_official?"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="tik-tok"
+            class="social-icon"
+          >
+            <img
+              src="assets/icons/tik-tok.svg"
+              alt="tik-tok"
+              class="social-img"
+            />
+          </a>
+        </div>
+        <div class="company-info">
+          <h3 class="company-name" aria-label="კომპანია">კომპანია</h3>
+          <a href="about.html" aria-label="ჩვენს შესახებ">ჩვენს შესახებ</a>
+          <a href="branches.html" aria-label="ფილიალები">ფილიალები</a>
+        </div>
+        <div class="map">
+          <h3>მთავარი ოფისი</h3>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47657.94755182925!2d44.84534559699106!3d41.70710120322505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40440d8c8a2c658d%3A0xb08e5af2593adea5!2z4YOR4YOY4YOR4YOa4YOj4YOh4YOY!5e0!3m2!1ska!2sge!4v1796108291072!5m2!1ska!2sge"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            title="Google Maps"
+            aria-label="Google Maps"
+          >
+          </iframe>
+        </div>
+
+        <p class="copyright">&copy; 2021 ბიბლუსი.ყველა უფლება დაცულია.</p>
+      </div>
+    </footer>
+  </body>
+</html>

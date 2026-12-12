@@ -1,0 +1,146 @@
+
+
+/* რეგისტრაციის მთავარი ბარათი */
+.account-card-register-card {
+  width: 90%;
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+.account-card-register-card .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+/* რეგისტრაციის სათაური */
+.account-card-register-card h1 {
+  text-align: center;
+  color: #542027;
+  font-size: 28px;
+  margin: 20px 0 30px;
+}
+
+/* მთავარი გვერდის ბმული */
+.account-card-register-card > a {
+  color: #a98545;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+/* რეგისტრაციის ფორმა */
+.account-card-register-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ველების სათაურები */
+.account-card-register-card label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #542027;
+  
+}
+
+/* შესავსები ველები */
+.account-card-register-card input:not([type="checkbox"]),
+.account-card-register-card select {
+  width: 100%;
+  height: 48px;
+  padding: 12px 15px;
+  border: 1px solid #d6d6d6;
+  border-radius: 8px;
+  background-color: #fafafa;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+/* ველზე დაჭერის ეფექტი */
+.account-card-register-card input:focus,
+.account-card-register-card select:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
+  border-color: #a98545;
+  box-shadow: 0 0 0 3px rgba(169, 133, 69, 0.15);
+}
+
+/* ველების დამხმარე ტექსტი */
+.account-card-register-card input::placeholder {
+  color: #250202;
+  font-size: 14px;
+  opacity: 1;
+}
+
+/* ანგარიშის ტიპის არჩევა */
+.account-card-register-card select {
+  cursor: pointer;
+  color: #333;
+}
+
+/* წესები და პირობები */
+.terms-row {
+  margin-top: 10px;
+}
+
+.terms-row label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* Checkbox-ის დიზაინი */
+.terms-row input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #542027;
+  cursor: pointer;
+}
+
+/* რეგისტრაციის ღილაკი */
+.account-card-register-card button {
+  width: 100%;
+  padding: 15px;
+  background-color: #542027;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ღილაკის Hover ეფექტი */
+.account-card-register-card button:hover {
+  background-color: #75343d;
+}
+
+/* უკვე გაქვს ანგარიში? */
+.account-card-register-card p {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 25px;
+  color: #666;
+}
+
+/* შესვლის ბმული */
+.account-card-register-card p a {
+  color: #542027;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.account-card-register-card a:hover {
+  text-decoration: underline;
+}
+
+

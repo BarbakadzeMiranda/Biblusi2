@@ -1,0 +1,10 @@
+.empty-cart {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--gap-large);
+    text-align: center;
+    padding: var(--padding-large);
+}

@@ -1,0 +1,35 @@
+.sidebar .filter label {
+    display: flex;                                     
+    margin-block: 4px;                
+    gap: var(--gap-small);
+    align-items: center;  
+}
+.sidebar .filter input[type="checkbox"] {
+    flex-shrink:0;                                
+}
+.sidebar summary {
+    cursor: pointer;
+    font-weight: var(--font-weight);
+}
+.aside-menu {
+      flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    top: 15px;
+    right: 20px;
+    position: relative;
+    z-index: 100;
+
+}
+#menu-aside:focus-visible + .aside-menu {
+    outline: 2px solid var(--primary-color, #222);
+}
+
+#menu-aside,
+ .aside-menu,
+  .div-mobile {
+  display: none;
+}
+
+
